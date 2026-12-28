@@ -1,6 +1,16 @@
 {
   "name": "optimizer-backend",
-  "version": "1.0.0",
-  "description": "Proxy server for Prompt Optimizer and security purpose.",
-  "license": "MIT"
+  "version": "2.0.0",
+  "description": "Serverless proxy backend for Prompt Optimizer Chrome Extension, powered by Dvyra v2.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^6.49.0"
+  }
 }
